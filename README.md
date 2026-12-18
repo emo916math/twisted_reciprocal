@@ -148,8 +148,7 @@ Constants $`C`$ depend only on the fixed parameters shown.
 
 8. **`gelfond_height_complex`** (Gelfond's lemma): for $`P, Q \in \mathbb{C}[x]`$ with
    $`\deg P + \deg Q \le d`$, each product of a coefficient of $`P`$ and a coefficient of $`Q`$ is at most
-   $`2^d(d+1)\,H(PQ)`$ in absolute value, where $`H`$ is the maximum coefficient size. (The rational
-   case `gelfond_height` is derived from it.)
+   $`2^d(d+1)\,H(PQ)`$ in absolute value, where $`H`$ is the maximum coefficient size.
 9. **`dedekind_prague`** (Dedekind's Prague theorem): if $`P, Q`$ have algebraic coefficients and
     $`PQ`$ has algebraic-integer coefficients, then every product $`P_i Q_j`$ is an algebraic integer.
 10. **`mahler_eq_mulHeight`** (Mahler; Bombieri–Gubler 1.6.6): if $`\alpha`$ generates $`K`$ and has
