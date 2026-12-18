@@ -170,12 +170,12 @@ Constants $`C`$ depend only on the fixed parameters shown.
 
 ### Local inputs to the sieves
 
-15. **`bhargava_weight`** (Bhargava, Props. 26 and 30): for $`p > n`$ and each $`k \le n`$, there is a
+15. **`bhargava_weight`** (Bhargava, Props. 26 and 30): for $`p \gt n`$ and each $`k \le n`$, there is a
     nonnegative weight on degree-$`n`$ forms over $`\mathbb{F}_p`$ that is $`\ge 1`$ on forms of index
     $`\ge k`$. Its Fourier transform is $`O(p^{-k})`$ at $`0`$ and $`O(p^{-k-1/2})`$ elsewhere.
 16. **`abo_index`** (Anderson–Bhargava–O'Dorney, Lemma 5.3): for irreducible $`g`$ with root
-    $`\alpha`$ and $`p > n`$, $`v_p(\mathrm{Disc}\,\mathbb{Q}(\alpha)) \le \mathrm{ind}(g \bmod p)`$.
-17. **`bhargava_disc_sq`** (Bhargava; Bhargava–Shankar–Wang): if $`p > n`$ and $`g \bmod p`$ has index
+    $`\alpha`$ and $`p \gt n`$, $`v_p(\mathrm{Disc}\,\mathbb{Q}(\alpha)) \le \mathrm{ind}(g \bmod p)`$.
+17. **`bhargava_disc_sq`** (Bhargava; Bhargava–Shankar–Wang): if $`p \gt n`$ and $`g \bmod p`$ has index
     $`\ge 2`$ (a triple root or two double roots over $`\overline{\mathbb{F}}_p`$, counting the root at
     infinity), then $`p^2 \mid \mathrm{disc}\,g`$.
 
