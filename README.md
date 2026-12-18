@@ -35,8 +35,8 @@ ones among them.
 
 ```math
 \begin{aligned}
-E_{n,b}(H) &= \kappa_{n,\operatorname{sgn} b}\,\rho(|b|)\,|b|^{-n(3n+1)/4}\,H^{n}\log H + O(H^{n}),\\
-E^{\mathrm{monic}}_{n,b}(H) &= \kappa_{n-1,\operatorname{sgn} b}\,\rho(|b|)\,|b|^{-3n(n-1)/4}\,H^{n-1}\log H + O(H^{n-1}),
+E_{n,b}(H) &= \kappa_{n,\mathrm{sgn}\, b}\,\rho(|b|)\,|b|^{-n(3n+1)/4}\,H^{n}\log H + O(H^{n}),\\
+E^{\mathrm{monic}}_{n,b}(H) &= \kappa_{n-1,\mathrm{sgn}\, b}\,\rho(|b|)\,|b|^{-3n(n-1)/4}\,H^{n-1}\log H + O(H^{n-1}),
 \end{aligned}
 ```
 
@@ -109,7 +109,7 @@ The files follow the structure of the paper:
 | --- | --- |
 | `Defs` | Definitions and the statement of Theorem 1.1 |
 | `Basic`, `TauAlg`, `Bounds`, `Galois`, `GalAux`, `Kummer`, `Reduction`, `Components`, `Main` | §2: reduction to the subgroups $`G_1, G_2, G_3`$. Theorem 1.1 is derived from Theorems 3.1, 4.1 and 5.1 |
-| `ABO*` | §2, Proposition 2.2 and Lemma 2.4 (the group theory of Anderson–Bertelli–O'Dorney): if $`G_g = S_n`$ and $`G_f \ne S_2 \wr S_n`$, then $`G_f \subseteq G_1`$, $`G_2`$ or ($`n`$ odd) $`G_3`$. Proved via multiquadratic Kummer theory, characters of $`S_n`$ and of point stabilizers, and $`\operatorname{disc} g = \operatorname{lc}(g)^{2n-2} V^2`$ |
+| `ABO*` | §2, Proposition 2.2 and Lemma 2.4 (the group theory of Anderson–Bertelli–O'Dorney): if $`G_g = S_n`$ and $`G_f \ne S_2 \wr S_n`$, then $`G_f \subseteq G_1`$, $`G_2`$ or ($`n`$ odd) $`G_3`$. Proved via multiquadratic Kummer theory, characters of $`S_n`$ and of point stabilizers, and $`\mathrm{disc}\, g = \mathrm{lc}(g)^{2n-2} V^2`$ |
 | `G1*` | §3, Theorem 3.1: the $`H^n \log H`$ asymptotic for $`G_1`$ (geometry of numbers on a conic fibration, Möbius sums, elliptic-integral constants) |
 | `G2*` | §4, Theorem 4.1: the $`O(H^n)`$ bound for $`G_2`$ (field multiplicity, Fourier sieve, square sieve, exceptional cases) |
 | `G3*` | §5, Theorem 5.1: the $`O(H^n)`$ bound for $`G_3`$ when $`n`$ is odd (factorizations over quadratic fields) |
