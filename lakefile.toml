@@ -1,0 +1,10 @@
+name = "TwistedReciprocal"
+defaultTargets = ["BTwisted"]
+
+[[lean_lib]]
+name = "BTwisted"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "9d4a3c9c8492f2aec22f28e3a881deec3ce825fb"
